@@ -2,7 +2,6 @@
   "name": "@skylink/aviation-sdk",
   "version": "1.0.0",
   "description": "Official TypeScript/JavaScript SDK for the SkyLink Aviation API — real-time flight data, weather, ADS-B tracking, airport charts, and more.",
-  "author": "SkyLink Aviation <dev@skylinkapi.com>",
   "license": "MIT",
   "homepage": "https://github.com/skylinkapi/aviation-sdk#readme",
   "repository": {
