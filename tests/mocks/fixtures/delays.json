@@ -1,0 +1,13 @@
+[
+  {
+    "type": "GDP",
+    "icao": "KJFK",
+    "iata": "JFK",
+    "reason": "WEATHER",
+    "avg_delay_minutes": 45,
+    "min_delay_minutes": 30,
+    "max_delay_minutes": 90,
+    "end_time": "2024-01-01T23:00:00Z",
+    "trend": "Decreasing"
+  }
+]

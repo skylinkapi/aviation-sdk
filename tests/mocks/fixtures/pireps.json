@@ -1,0 +1,11 @@
+[
+  {
+    "raw": "UA /OV JFK /TM 1830 /FL180 /TP B737 /TB LGT /RM SMOOTH ABOVE FL200",
+    "report_type": "UA",
+    "location": "JFK",
+    "time": "2024-01-01T18:30:00Z",
+    "flight_level": 180,
+    "aircraft_type": "B737",
+    "turbulence": "LGT"
+  }
+]

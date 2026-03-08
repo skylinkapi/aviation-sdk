@@ -1,0 +1,16 @@
+{
+  "origin": {
+    "icao": "KJFK",
+    "coordinates": { "lat": 40.63972, "lon": -73.77889 },
+    "name": "John F Kennedy International Airport"
+  },
+  "destination": {
+    "icao": "EGLL",
+    "coordinates": { "lat": 51.4775, "lon": -0.46139 },
+    "name": "Heathrow Airport"
+  },
+  "distance_nm": 3025,
+  "distance_km": 5603,
+  "distance_mi": 3482,
+  "bearing": 52
+}

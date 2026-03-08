@@ -1,0 +1,29 @@
+{
+  "origin": {
+    "icao": "KJFK",
+    "metar": {
+      "raw": "KJFK 011851Z 27015KT 10SM FEW040 BKN250 22/12 A2996",
+      "station": "KJFK",
+      "time": "2024-01-01T18:51:00Z",
+      "flight_category": "VFR"
+    },
+    "notams": [],
+    "delays": []
+  },
+  "destination": {
+    "icao": "EGLL",
+    "metar": {
+      "raw": "EGLL 011820Z 24010KT 9999 SCT025 15/09 Q1015",
+      "station": "EGLL",
+      "time": "2024-01-01T18:20:00Z",
+      "flight_category": "VFR"
+    },
+    "notams": [],
+    "delays": []
+  },
+  "distance_nm": 3025,
+  "estimated_duration_minutes": 420,
+  "winds_aloft": [],
+  "pireps": [],
+  "air_sigmets": []
+}

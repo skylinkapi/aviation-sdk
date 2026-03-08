@@ -1,0 +1,32 @@
+[
+  {
+    "icao24": "a0b1c2",
+    "callsign": "UAL100",
+    "registration": "N12345",
+    "aircraft_type": "B777",
+    "position": {
+      "coordinates": { "lat": 41.5, "lon": -74.0 },
+      "altitude_ft": 12000,
+      "ground_speed_kts": 320,
+      "track": 90,
+      "vertical_rate": 1500
+    },
+    "on_ground": false,
+    "last_contact": 1704067200
+  },
+  {
+    "icao24": "d4e5f6",
+    "callsign": "DAL200",
+    "registration": "N67890",
+    "aircraft_type": "A321",
+    "position": {
+      "coordinates": { "lat": 40.9, "lon": -73.9 },
+      "altitude_ft": 8000,
+      "ground_speed_kts": 280,
+      "track": 180,
+      "vertical_rate": -800
+    },
+    "on_ground": false,
+    "last_contact": 1704067190
+  }
+]

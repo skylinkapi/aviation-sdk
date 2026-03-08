@@ -1,0 +1,22 @@
+{
+  "flight_number": "UA100",
+  "airline_iata": "UA",
+  "airline_icao": "UAL",
+  "origin_icao": "KJFK",
+  "origin_iata": "JFK",
+  "destination_icao": "EGLL",
+  "destination_iata": "LHR",
+  "scheduled_departure": "2024-01-01T21:00:00Z",
+  "scheduled_arrival": "2024-01-02T09:00:00Z",
+  "status": "active",
+  "registration": "N12345",
+  "aircraft_type": "B777",
+  "position": {
+    "coordinates": { "lat": 51.5, "lon": -10.2 },
+    "altitude_ft": 38000,
+    "ground_speed_kts": 480,
+    "heading": 45,
+    "vertical_rate": 0,
+    "timestamp": "2024-01-02T04:30:00Z"
+  }
+}

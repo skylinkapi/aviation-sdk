@@ -1,0 +1,27 @@
+{
+  "icao_code": "KJFK",
+  "source": "faa",
+  "charts": {
+    "APP": [
+      {
+        "name": "ILS OR LOC RWY 22L",
+        "url": "https://aeronav.faa.gov/d-tpp/2602/00610IL22L.PDF",
+        "category": "APP"
+      },
+      {
+        "name": "ILS OR LOC RWY 31L",
+        "url": "https://aeronav.faa.gov/d-tpp/2602/00610IL31L.PDF",
+        "category": "APP"
+      }
+    ],
+    "GEN": [
+      {
+        "name": "AIRPORT DIAGRAM",
+        "url": "https://aeronav.faa.gov/d-tpp/2602/00610AD.PDF",
+        "category": "GEN"
+      }
+    ]
+  },
+  "total_count": 3,
+  "fetched_at": "2024-01-01T18:51:00Z"
+}

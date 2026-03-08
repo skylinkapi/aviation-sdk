@@ -1,0 +1,11 @@
+{
+  "origin": "KJFK",
+  "destination": "EGLL",
+  "aircraft_type": "B744",
+  "distance_nm": 2991.27,
+  "estimated_minutes": 448,
+  "estimated_hours_display": "7h 28m",
+  "min_minutes": 394,
+  "max_minutes": 502,
+  "model_version": "1.0.0"
+}

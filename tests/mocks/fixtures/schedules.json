@@ -1,0 +1,26 @@
+[
+  {
+    "flight_number": "UA100",
+    "airline_iata": "UA",
+    "airline_icao": "UAL",
+    "origin_icao": "KJFK",
+    "origin_iata": "JFK",
+    "destination_icao": "EGLL",
+    "destination_iata": "LHR",
+    "scheduled_departure": "2024-01-01T21:00:00Z",
+    "scheduled_arrival": "2024-01-02T09:00:00Z",
+    "status": "scheduled"
+  },
+  {
+    "flight_number": "UA200",
+    "airline_iata": "UA",
+    "airline_icao": "UAL",
+    "origin_icao": "KJFK",
+    "origin_iata": "JFK",
+    "destination_icao": "KLAX",
+    "destination_iata": "LAX",
+    "scheduled_departure": "2024-01-01T22:00:00Z",
+    "scheduled_arrival": "2024-01-02T01:30:00Z",
+    "status": "scheduled"
+  }
+]

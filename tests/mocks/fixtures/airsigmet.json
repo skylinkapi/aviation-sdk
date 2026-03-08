@@ -1,0 +1,10 @@
+[
+  {
+    "id": "BOSMA0001",
+    "type": "AIRMET",
+    "hazard": "TURB",
+    "valid_from": "2024-01-01T18:00:00Z",
+    "valid_to": "2024-01-02T00:00:00Z",
+    "area": "BOSTON FIR"
+  }
+]

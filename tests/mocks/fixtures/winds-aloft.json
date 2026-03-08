@@ -1,0 +1,10 @@
+{
+  "station": "KJFK",
+  "valid_time": "2024-01-01T18:00:00Z",
+  "levels": [
+    { "altitude_ft": 3000, "wind_direction": 260, "wind_speed": 20, "temperature": 10 },
+    { "altitude_ft": 6000, "wind_direction": 270, "wind_speed": 30, "temperature": 5 },
+    { "altitude_ft": 9000, "wind_direction": 275, "wind_speed": 45, "temperature": -2 },
+    { "altitude_ft": 12000, "wind_direction": 280, "wind_speed": 55, "temperature": -8 }
+  ]
+}

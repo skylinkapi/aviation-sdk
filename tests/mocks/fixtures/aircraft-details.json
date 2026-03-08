@@ -1,0 +1,17 @@
+{
+  "icao24": "a0b1c2",
+  "registration": "N12345",
+  "type_code": "B77W",
+  "type_name": "Boeing 777-300ER",
+  "manufacturer": "Boeing",
+  "operator": "United Airlines",
+  "operator_icao": "UAL",
+  "operator_iata": "UA",
+  "country": "US",
+  "military": false,
+  "government": false,
+  "engines": 2,
+  "engine_type": "jet",
+  "year_manufactured": 2015,
+  "serial_number": "41588"
+}

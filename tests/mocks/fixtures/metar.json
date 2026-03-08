@@ -1,0 +1,16 @@
+{
+  "raw": "KJFK 011851Z 27015KT 10SM FEW040 BKN250 22/12 A2996 RMK AO2 SLP143 T02220117",
+  "station": "KJFK",
+  "time": "2024-01-01T18:51:00Z",
+  "wind_direction": 270,
+  "wind_speed": 15,
+  "visibility": 10,
+  "sky_condition": [
+    { "cover": "FEW", "base_ft_agl": 4000 },
+    { "cover": "BKN", "base_ft_agl": 25000 }
+  ],
+  "temperature": 22,
+  "dew_point": 12,
+  "altimeter": 29.96,
+  "flight_category": "VFR"
+}

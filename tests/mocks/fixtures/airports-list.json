@@ -1,0 +1,22 @@
+[
+  {
+    "icao": "KJFK",
+    "iata": "JFK",
+    "name": "John F Kennedy International Airport",
+    "type": "large_airport",
+    "country": "US",
+    "coordinates": { "lat": 40.63972, "lon": -73.77889 },
+    "elevation_ft": 13,
+    "distance_nm": 0
+  },
+  {
+    "icao": "KLGA",
+    "iata": "LGA",
+    "name": "LaGuardia Airport",
+    "type": "large_airport",
+    "country": "US",
+    "coordinates": { "lat": 40.77725, "lon": -73.87261 },
+    "elevation_ft": 21,
+    "distance_nm": 9
+  }
+]

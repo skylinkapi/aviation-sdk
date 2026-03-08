@@ -1,0 +1,10 @@
+[
+  {
+    "icao": "UAL",
+    "iata": "UA",
+    "name": "United Airlines",
+    "callsign": "UNITED",
+    "country": "US",
+    "active": true
+  }
+]

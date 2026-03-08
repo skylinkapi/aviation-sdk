@@ -1,0 +1,6 @@
+{
+  "sources": [
+    { "source_id": "faa", "name": "FAA", "icao_prefixes": ["K", "P"] },
+    { "source_id": "france", "name": "SIA (France)", "icao_prefixes": ["LF"] }
+  ]
+}

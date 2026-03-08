@@ -1,0 +1,88 @@
+{
+  "name": "@skylink/aviation-sdk",
+  "version": "1.0.0",
+  "description": "Official TypeScript/JavaScript SDK for the SkyLink Aviation API — real-time flight data, weather, ADS-B tracking, airport charts, and more.",
+  "author": "SkyLink Aviation <dev@skylinkapi.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/skylinkapi/aviation-sdk#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/skylinkapi/aviation-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/skylinkapi/aviation-sdk/issues"
+  },
+  "keywords": [
+    "aviation",
+    "flight",
+    "adsb",
+    "metar",
+    "weather",
+    "airport",
+    "api",
+    "sdk",
+    "skylink",
+    "rapidapi"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --project tsconfig.build.json --noEmit",
+    "lint": "eslint src tests --ext .ts",
+    "lint:fix": "eslint src tests --ext .ts --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run build && npm run typecheck && npm test"
+  },
+  "dependencies": {
+    "ky": "^1.7.2"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.27.1",
+    "@types/node": "^20.11.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "@vitest/coverage-v8": "^1.3.0",
+    "eslint": "^8.56.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-prettier": "^5.1.3",
+    "msw": "^2.1.5",
+    "prettier": "^3.2.4",
+    "tsup": "^8.0.2",
+    "typescript": "^5.3.3",
+    "vitest": "^1.3.0"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "icao": "KJFK",
+  "iata": "JFK",
+  "name": "John F Kennedy International Airport",
+  "type": "large_airport",
+  "country": "US",
+  "region": "US-NY",
+  "municipality": "New York",
+  "coordinates": { "lat": 40.63972, "lon": -73.77889 },
+  "elevation_ft": 13,
+  "scheduled_service": true,
+  "gps_code": "KJFK",
+  "local_code": "JFK"
+}
