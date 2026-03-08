@@ -7,7 +7,7 @@
   "homepage": "https://github.com/skylinkapi/aviation-sdk#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/skylinkapi/aviation-sdk.git"
+    "url": "git+https://github.com/skylinkapi/aviation-sdk.git"
   },
   "bugs": {
     "url": "https://github.com/skylinkapi/aviation-sdk/issues"
